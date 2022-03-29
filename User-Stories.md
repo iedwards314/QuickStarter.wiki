@@ -77,7 +77,7 @@
       - I can delete an active project (forfeiting all contributions) via a button (confirmation required)
         - Purpose: I can easily delete a financing project
 
-## Financing and Rewards (CRUD)
+## Financial Backing and Rewards (CRUD)
 
 ### Add a user Financing Post
 - As a logged in user, I want to be able to add support a financing project
