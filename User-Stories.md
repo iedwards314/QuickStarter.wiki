@@ -97,9 +97,43 @@
         - Purpose: I can easily view a financing project for my business
 
 ### Update a Financing Project
+- As a logged in user, I want to be able to update a financing event for my business.
+  - While on any page of the site:
+    - I can click a button in the Nav bar that takes me to a page that lists all of my businesses.
+    - I can click on the image of the business to take me to the specific business page.
+    - While on that page I can see all financing projects related to this business and can click the active project
+      - I can modify an active project (like end date or other information)
+        - Purpose: I can easily update a financing project for my business
 
 ### Delete a Financing Project
+- As a logged in user, I want to be able to delete a financing event for my business.
+  - While on any page of the site:
+    - I can click a button in the Nav bar that takes me to a page that lists all of my businesses.
+    - I can click on the image of the business to take me to the specific business page.
+    - While on that page I can see all financing projects related to this business and can click the active project
+      - I can delete an active project (forfeiting all contributions) via a button (confirmation required)
+        - Purpose: I can easily delete a financing project for my business
 
+### Add a user Financing Post
+- As a logged in user, I want to be able to add support a financing event for a business.
+  - While on a business page with an active financing:
+    - I can click a button that allows me to go to a financing support form
+    - I fill out the needed information and post the amount of my contribution
+    - Depending on the amount of support I can receive rewards 
+        - Purpose: I can easily support an active financing project for a business
+
+### Delete a user Financing Post
+- As a logged in user, I want to be able to remove support on a financing event for a business.
+  - While on a business page with an active financing:
+    - I can click a button that allows me to cancel my financing (confirmation needed)
+    - This will remove any achieved rewards from this contribution
+        - Purpose: I can easily remove support for an active financing project for a business
+
+### View a user Financing Posts
+- As a logged in user, I want to be able to view all of my support for different financing events 
+  - I can click a button in the nav bar that takes me to page that lists my supported financings (active and past)
+    - I can click a button that allows me to cancel my financing (confirmation needed) if in the active section
+        - Purpose: I can easily view support for an active financing project for a business
 
 ## Search
 
