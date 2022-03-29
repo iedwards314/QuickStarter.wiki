@@ -112,6 +112,13 @@
 
 ## Categories / Discover Feature
 
+### Categories / Discover Feature functionality
+
+  - While on any page of the site:
+    - I can click a *category* link or click *discover*
+    - I can view a list of businesses matching the category button or see a list of categories when I click discover
+        - Purpose: I can run larger searches for businesses matching category requirements
+
 ## Follow Project (Bonus)
 
 ## Payments (Bonus)
