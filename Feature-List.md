@@ -1,4 +1,3 @@
-## Feature List
 
 ### Businesses (Projects)
 - Logged In User can start a business
