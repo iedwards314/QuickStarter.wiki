@@ -6,12 +6,13 @@
 - Logged in User can view their list of businesses
 - Logged in User can declare bankruptcy (delete) their business
 
-### Financings & Businesses Supporter Rewards (Backing projects & Rewards)
+### Financings
 - Logged in User can create a financing event for their owned business with a start and end date
 - Logged in User can pledge money to a business (not their own)
 - Logged in User can see money pledged by users for the financing event
 - Logged in User can cancel a financing event
 
+### Businesses Supporter Rewards (Backing projects & Rewards)
 - Logged in User can view a list of financing events history
 - Logged in User receive rewards for funding certain thresh-holds
 
