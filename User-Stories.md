@@ -79,7 +79,7 @@
 
 ## Financial Backing and Rewards (CRUD)
 
-### Add a user Financing Post
+### Add a contribution
 - As a logged in user, I want to be able to add support a financing project
   - While on a project page with an active financing:
     - I can click a button that allows me to go to a financing support form
@@ -87,19 +87,19 @@
     - Depending on the amount of support I can receive rewards 
         - Purpose: I can easily support an active financing project
 
-### Delete a user Financing Post
+### Delete a contribution
 - As a logged in user, I want to be able to remove support on a financing event
   - While on a project page with an active financing:
     - I can click a button that allows me to cancel my financing (confirmation needed)
     - This will remove any achieved rewards from this contribution
         - Purpose: I can easily remove support for an active financing project
 
-### Upgrade a user Financing Post
-- As a logged in user, I want to be able to update support on a financing event
+### Edit a contribution
+- As a logged in user, I want to be able to edit support on a financing event
   - While on a project page with an active financing:
-    - I can click a button that allows me to cancel my financing (confirmation needed)
-    - This will remove any achieved rewards from this contribution
-        - Purpose: I can easily remove support for an active financing project
+    - I can click a button that allows me to edit my financing (confirmation needed)
+    - This will update any achieved rewards from this contribution
+        - Purpose: I can easily edit support for an active financing project
 
 ### View a user Financing Posts
 - As a logged in user, I want to be able to view all of my support for different financing events 
