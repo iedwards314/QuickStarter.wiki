@@ -26,7 +26,7 @@
 ### Categories / Discover feature
 - Anyone can click a category label and get a list of projects
 
-### Bonus: Follow Project
+### Bonus: Follow a Project
 - Logged in user can like a financing event project
 - Logged in user can see a list of all the events they liked
 
