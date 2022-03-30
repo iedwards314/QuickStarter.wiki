@@ -31,4 +31,17 @@
 - Logged in user can see a list of all the events they liked
 
 ### Bonus: Payments
-- Logged in user can submit a payment for the financing event
+- Logged in user can submit new payment information
+- Logged in user can submit view payment information
+- Logged in user can submit update payment information
+- Logged in user can submit delete payment information
+
+### Bonus: Comments
+- Logged in user can post a comment on a financing event (not their own, see updates)
+- Logged in user can view comments on a financing event
+- Logged in user can delete their own comment on a financing event
+
+### Bonus: Updates
+- Logged in user can post updates on their financing project
+- Logged in user can view the existing updates on their financing project
+- Logged in user can delete updates on their financing project
