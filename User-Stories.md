@@ -127,4 +127,41 @@
 
 ## Follow Project (Bonus)
 
+### Follow a Project (CREATE)
+- As a logged in user, I want to be able to follow a financing project
+  - While on a project page
+    - I can click a button that allows me to follow the project
+        - Purpose: I can easily follow an active financing project
+
+### Unfollow a Project (DELETE)
+- As a logged in user, I want to be able to stop following a financing project
+  - While on a project page
+    - I can click a button that allows me to unfollow the project
+        - Purpose: I can easily unfollow an active financing project
+
+### View Followed Projects (VIEW)
+- As a logged in user, I want to be able to view all the projects I follow
+  - While on a project page
+    - I can click a button that allows me to follow the project
+        - Purpose: I can easily follow an active financing project
+
 ## Payments (Bonus)
+
+### Create a payment method
+- As a logged in user, I want to be able to pay for my project support by adding personal payment data
+  - While on any page
+    - I can click a nav button that allows me go to a payment method page
+    - I can fill out the required information and click save to store my payment data
+        - Purpose: When I post support for a financing project I want to confirm my payment data
+
+### Delete Payment Method
+- As a logged in user, I want to be able to remove payment information
+  - While on a any page
+    - I can click a button that allows me to go to a payment method page
+        - Purpose: I can easily remove payment information
+
+### View Payment Methods
+- As a logged in user, I want to be able to view all of my payment methods
+  - While on any page
+    - I can click a button that allows me to got to a payment method page
+        - Purpose: I can easily view all payment information
