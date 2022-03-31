@@ -3,3 +3,4 @@
 Welcome to the QuickStarter-Frontend wiki! Quickstarter is an app (clone of Kickstarter) for business founders to connect with perspective investors/angels to allow the businesses to receive donations to begin their businesses. Businesses receive support without the expectation of receiving ownership or expectations of return of capital. 
 
 ## Links
+[Feature List](https://github.com/iedwards314/QuickStarter-Frontend/wiki/Feature-List)
