@@ -165,3 +165,41 @@
   - While on any page
     - I can click a button that allows me to got to a payment method page
         - Purpose: I can easily view all payment information
+
+## Comments (Bonus)
+
+### Create a comment
+- As a logged in user, I want to be able to comment on a project
+  - While on the financing project page, I can click on a button and a comment form/model comes up
+  - I can write a comment and submit the comment to create it
+        - Purpose: When I want to comment on a project I can
+
+### Delete a Comment
+- As a logged in user, I want to be able to remove my comment(s)
+  - While on the financing project page, I can click on a button to delete my comment
+    - I can click a button that allows me to remove my comment
+        - Purpose: I can easily remove comments
+
+### View Comments
+- As a logged in user, I view comments on a project
+  - While on the financing project I can see a list of comments
+    - Purpose: I can easily view all comments
+
+## Updates (Bonus)
+
+### Create an update
+- As a logged in user, I want to be able to update on my own project
+  - While on the financing project page, I can click on a button to bring up an update form
+  - I can write a comment and submit the comment to create it
+        - Purpose: When I want to comment on a project I can
+
+### Delete an update
+- As a logged in user, I want to be able to remove my update(s)
+  - While on the financing project page, I can click on a button to delete my update on my project
+    - I can click a button that allows me to remove my update
+        - Purpose: I can easily remove updates on a project I own
+
+### View update
+- As a logged in user, I view updates on a project
+  - While on the financing project I can see a list of updates
+    - Purpose: I can easily view all updates
