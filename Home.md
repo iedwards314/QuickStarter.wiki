@@ -4,3 +4,5 @@ Welcome to the QuickStarter-Frontend wiki! Quickstarter is an app (clone of Kick
 
 ## Links
 [Feature List](https://github.com/iedwards314/QuickStarter-Frontend/wiki/Feature-List)
+
+[User Stories](https://github.com/iedwards314/QuickStarter-Frontend/wiki/User-Stories)
