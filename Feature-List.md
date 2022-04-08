@@ -9,9 +9,7 @@
 
 (User Facing)
 - Logged in User can support a financing project by adding a contribution, receiving a tiered reward in exchange
-- Logged in User can edit their prior contributions by upgrading or downgrading
-- Logged in User can delete a contribution
-- Logged in User can view a list of their contributions
+- (BONUS) Logged in User can view a list of their contributions on a profile page
 
 (Business Facing)
 - Logged in User can view current rewards for their finance projects
